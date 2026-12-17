@@ -2,7 +2,7 @@
 
 ## About Me
 
-Hi, I’m Sinthujah, a Public Health graduate with over two years of experience in AI data quality, annotation, and evaluation. I am transitioning into data analytics and developing the technical and analytical skills needed to work across a variety of industries.
+Hi, I’m Sinthujah, a Public Health graduate with nearly 4 years of experience in AI data quality, annotation, and evaluation. I am transitioning into data analytics and developing the technical and analytical skills needed to work across a variety of industries.
 
 My experience lies at the intersection of data quality, research, and machine learning evaluation. I enjoy working with messy, real-world data and transforming it into clear, meaningful, and actionable insights.
 
