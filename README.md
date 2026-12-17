@@ -1,39 +1,30 @@
-# Data Analytics Portfolio
+# Sinthujah Gunasekaram — Data Analytics Portfolio
 
-## About Me
+Data analyst with nearly 4 years of experience in AI data quality: validating large datasets, building ground-truth data, classifying errors, and turning quality issues into clear recommendations. BASc in Public Health and Safety (Minor in Computer Science) from Toronto Metropolitan University; currently completing a Business Analytics postgraduate certificate at Seneca Polytechnic.
 
-Hi, I’m Sinthujah, a Public Health graduate with nearly 4 years of experience in AI data quality, annotation, and evaluation. I am transitioning into data analytics and developing the technical and analytical skills needed to work across a variety of industries.
+All projects use public or simulated data and contain no confidential information from previous employers.
 
-My experience lies at the intersection of data quality, research, and machine learning evaluation. I enjoy working with messy, real-world data and transforming it into clear, meaningful, and actionable insights.
+## Projects
 
-This portfolio showcases my skills in data analysis, data cleaning, exploratory data analysis, dashboard development, and SQL. All projects use public datasets or simulated data and do not contain confidential information from previous employers.
+| Project | Question | Tools | Status |
+|---|---|---|---|
+| [Primary Care Access in Simcoe County]( https://github.com/sgunas/Data-Analytics-Portfolio/edit/main/README.md#:~:text=simcoe%2Dprimary%2Dcare%2D-,access,-README.md) | Which of six Simcoe County municipalities should be prioritized for a closer look at gaps in team-based primary care access? *(Group capstone — my role: source validation, data collection and cleaning)* | Python, Excel, Power BI | In progress |
+| [Annotator Agreement Audit](In progress) | How consistent are human annotators, and where do they disagree most? | Python, SQL, Power BI | In progress |
+| [COVID-19 Data Mining]() | Extract, preprocess, visualize, and model COVID-19 data | Python, pandas, Jupyter | In progress |
 
-## Current Projects
+## Skills
 
-* Data cleaning and exploratory data analysis using Python
-* Interactive dashboard developed in Power BI
-* SQL case study using a simulated business dataset
-* Text-cleaning and model-evaluation project inspired by my AI data quality experience
+- **Languages & tools:** Python (pandas, NumPy, Matplotlib), SQL, Jupyter, Git/GitLab, Streamlit
+- **Visualization:** Power BI, Tableau
+- **Spreadsheets:** Excel, Google Sheets
+- **Analytics:** data cleaning, exploratory data analysis, data quality assessment, data validation, documentation and reporting
+- **Domain:** AI model evaluation, annotation quality, public health
 
-## Technical Skills
+## What I'm looking for
 
-* **Programming:** Python, pandas, NumPy, Matplotlib
-* **Databases:** SQL
-* **Data Visualization:** Power BI and Tableau
-* **Spreadsheets:** Microsoft Excel and Google Sheets
-* **Analytics:** Data cleaning, exploratory data analysis, data quality assessment, documentation, and reporting
-* **Additional Experience:** AI data annotation and model evaluation
-
-## Career Interests
-
-I am interested in data analytics opportunities across a variety of industries. I am especially drawn to roles where I can use data to solve practical problems, identify meaningful patterns, improve decision-making, and communicate findings clearly.
-
-Through this portfolio, I aim to demonstrate my ability to clean and analyze data, develop visualizations, communicate insights, and create organized analytical workflows.
+Full-time data quality, AI data, or data analyst roles starting in 2027, especially where clean, trustworthy data drives decisions.
 
 ## Contact
 
-Feel free to explore my projects and follow my progress as I continue building this portfolio.
-
-* **Email:** [sinthujah.gunas@gmail.com](mailto:sinthujah.gunas@gmail.com)
-* **LinkedIn:** Add your LinkedIn profile link here
-
+- Email: sinthujah.gunas@gmail.com
+- LinkedIn: [linkedin.com/in/sinthujahgunas](https://linkedin.com/in/sinthujahgunas)
