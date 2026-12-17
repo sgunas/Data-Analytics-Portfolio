@@ -11,10 +11,10 @@ Team: Sinthujah Gunasekaram, Isha, Prarthana, Gulshan, and Justian.
 My role: Data sourcing, collection, cleaning, and integration; geospatial and population-weighted travel-time analysis using Python and OpenRouteService; healthcare facility placement and scenario modelling; data visualization; and presentation of findings and strategic recommendations.
 
 **Baseline: driving time to the nearest primary care site**
-![Baseline dashboard](tableau/baseline_dashboard.png)
+![Baseline dashboard](images/baseline_dashboard.png)
 
 **Impact of adding one clinic in each municipality**
-![Scenario dashboard](tableau/scenario_dashboard.png)
+![Scenario dashboard](images/scenario_dashboard.png)
 ## Key findings
 
 | Municipality | Population | Avg. drive to nearest site (min) |
