@@ -4,13 +4,17 @@ Which Simcoe County municipalities have the longest drive to team-based primary 
 
 This project estimates driving time from every populated neighbourhood (2021 Census dissemination area) in seven Simcoe County municipalities to its nearest team-based primary care site. It then tests the effect of adding one hypothetical clinic in each municipality.
 
-> Group capstone project, Business Analytics Postgraduate Certificate, Seneca Polytechnic (2026).
-> Team: [add team member names]. My role: [e.g., data sourcing and cleaning, travel-time and scenario analysis in Python].
+Group capstone project, Business Analytics Postgraduate Certificate, Seneca Polytechnic (2026).
 
-![Dashboard preview](images/dashboard.png)
+Team: Sinthujah Gunasekaram, Isha, Prarthana, Gulshan, and Justian.
 
-**Interactive dashboard:** [Tableau Public link]
+My role: Data sourcing, collection, cleaning, and integration; geospatial and population-weighted travel-time analysis using Python and OpenRouteService; healthcare facility placement and scenario modelling; data visualization; and presentation of findings and strategic recommendations.
 
+**Baseline: driving time to the nearest primary care site**
+![Baseline dashboard](images/baseline_dashboard.png)
+
+**Impact of adding one clinic in each municipality**
+![Scenario dashboard](images/scenario_dashboard.png)
 ## Key findings
 
 | Municipality | Population | Avg. drive to nearest site (min) |
