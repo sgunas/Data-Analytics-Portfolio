@@ -8,7 +8,7 @@ All projects use public or simulated data and contain no confidential informatio
 
 | Project | Question | Tools | Status |
 |---|---|---|---|
-| [Primary Care Access in Simcoe County]( [https://github.com/sgunas/Data-Analytics-Portfolio/edit/main/README.md#:~:text=simcoe%2Dprimary%2Dcare%2D-,access,-README.md](https://github.com/sgunas/Data-Analytics-Portfolio/tree/main/simcoe-primary-care-access)) | Which of six Simcoe County municipalities should be prioritized for a closer look at gaps in team-based primary care access? *(Group capstone — my role: source validation, data collection and cleaning)* | Python, Excel, Power BI | In progress |
+| [Primary Care Access in Simcoe County](https://github.com/sgunas/Data-Analytics-Portfolio/tree/main/simcoe-primary-care-access) | Which of six Simcoe County municipalities should be prioritized for a closer look at gaps in team-based primary care access? *(Group capstone — my role: source validation, data collection and cleaning)* | Python, Excel, Tableau | Completed |
 | [Annotator Agreement Audit](In progress) | How consistent are human annotators, and where do they disagree most? | Python, SQL, Power BI | In progress |
 | [COVID-19 Data Mining]() | Extract, preprocess, visualize, and model COVID-19 data | Python, pandas, Jupyter | In progress |
 
